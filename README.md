@@ -1,4 +1,4 @@
-# Hi, I'm Jasvant Jangid 👋
+# Hi, I'm Jasvant Jangid
 
 BCA Graduate | Aspiring Python Backend Developer based in Jodhpur, India.
 
