@@ -3,7 +3,7 @@
 BCA Graduate | Aspiring Python Backend Developer based in Jodhpur, India.
 
 ### Currently Working On
-- Building practical Python projects (starting with CLI Expense Tracker)
+- Building real-world Python projects to sharpen my backend & problem-solving skills
 - Learning **Django**, **FastAPI**, and **SQL** for backend development
 - Practicing core Python & problem-solving daily
 
